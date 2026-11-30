@@ -42,10 +42,7 @@ location: Shanghai, China
 
 <!--START_SECTION:activity-->
 <!-- 本区块由 .github/workflows/activity.yml 自动生成，请勿手动编辑 -->
-- ⭐ 收藏（Star）了 [shenyicong/elevator-ebike-detection](https://github.com/shenyicong/elevator-ebike-detection) · <sub>5 天前</sub>
-- 🌿 创建分支 `docs/p0-final-onboarding-closure` ([intfai/first-pr-playbook](https://github.com/intfai/first-pr-playbook)) · <sub>2026-10-28</sub>
-- 🌿 创建分支 `feat/p0-beginner-onboarding-lab` ([intfai/first-pr-playbook](https://github.com/intfai/first-pr-playbook)) · <sub>2026-10-28</sub>
-- ⭐ 收藏（Star）了 [intfai/intfai](https://github.com/intfai/intfai) · <sub>2026-10-30</sub>
+- ⭐ 收藏（Star）了 [shenyicong/elevator-ebike-detection](https://github.com/shenyicong/elevator-ebike-detection) · <sub>6 天前</sub>
 <!--END_SECTION:activity-->
 
 ---
