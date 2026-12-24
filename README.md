@@ -42,7 +42,7 @@ location: Shanghai, China
 
 <!--START_SECTION:activity-->
 <!-- 本区块由 .github/workflows/activity.yml 自动生成，请勿手动编辑 -->
-- ⭐ 收藏（Star）了 [shenyicong/elevator-ebike-detection](https://github.com/shenyicong/elevator-ebike-detection) · <sub>29 天前</sub>
+- 暂无公开动态 —— 提交代码、开 Issue 或 Star 仓库后会出现在这里。
 <!--END_SECTION:activity-->
 
 ---
